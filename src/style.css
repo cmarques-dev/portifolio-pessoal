@@ -1,0 +1,398 @@
+﻿:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #202b24;
+  background-color: #f5f8f3;
+  --verde: #2f6f4f;
+  --verde-escuro: #173e2d;
+  --texto-secundario: #4e5d52;
+  --borda: #d9e4da;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body, figure {
+  margin: 0;
+}
+
+p {
+  line-height: 1.65;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+
+a:focus-visible, button:focus-visible {
+  outline: 3px solid #659974;
+  outline-offset: 4px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+section {
+  scroll-margin-top: 20px;
+}
+
+.container {
+  width: calc(100% - 48px);
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.atalho {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 12px;
+  color: white;
+  background-color: var(--verde-escuro);
+  transform: translateY(-150%);
+}
+
+.atalho:focus {
+  transform: translateY(0);
+}
+
+.cabecalho {
+  border-bottom: 1px solid var(--borda);
+}
+
+.barra {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.marca {
+  color: var(--verde-escuro);
+  font: bold 2rem Georgia, serif;
+  text-decoration: none;
+}
+
+.marca span {
+  color: var(--verde);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px clamp(14px, 3vw, 38px);
+}
+
+nav a {
+  font-size: 0.9375rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.apresentacao {
+  min-height: 535px;
+  display: grid;
+  grid-template-columns: 1.18fr 1fr;
+  align-items: center;
+  gap: 48px;
+  padding: 66px 28px 78px 0;
+}
+
+.rotulo {
+  margin: 0;
+  color: var(--verde);
+  font-size: 0.875rem;
+  font-weight: bold;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+h1, h2, h3 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--verde-escuro);
+}
+
+h1 {
+  margin-top: 14px;
+  font-size: clamp(3.3rem, 8vw, 6.25rem);
+  font-weight: normal;
+  letter-spacing: -0.055em;
+  line-height: 0.97;
+  overflow-wrap: anywhere;
+}
+
+h1 span {
+  color: var(--verde);
+  font-style: italic;
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  font-weight: normal;
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+
+h3 {
+  font-size: 1.65rem;
+  letter-spacing: -0.025em;
+}
+
+.introducao {
+  max-width: 415px;
+  margin: 24px 0 28px;
+  color: var(--texto-secundario);
+  font-size: 1.125rem;
+}
+
+.botao-principal {
+  display: inline-block;
+  padding: 15px 23px;
+  border-radius: 6px;
+  background-color: var(--verde-escuro);
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.botao-principal:hover {
+  background-color: var(--verde);
+}
+
+.retrato {
+  position: relative;
+  width: 100%;
+  max-width: 405px;
+  justify-self: end;
+  isolation: isolate;
+}
+
+.retrato::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 15px -15px -15px 15px;
+  border: 1px solid #8cae94;
+  border-radius: 48% 48% 8px 8px;
+}
+
+.retrato img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 48% 48% 8px 8px;
+  background-color: #dce9dc;
+}
+
+.secao-habilidades {
+  padding: 32px 34px;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  background-color: #e9f1e8;
+}
+
+.secao-habilidades h2 {
+  margin-bottom: 24px;
+  font-size: 2rem;
+}
+
+.lista-habilidades {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lista-habilidades li {
+  padding-left: 12px;
+  border-left: 2px solid #a6bda8;
+}
+
+.lista-habilidades strong, .lista-habilidades span {
+  display: block;
+}
+
+.lista-habilidades span {
+  margin-top: 5px;
+  color: var(--texto-secundario);
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.sobre {
+  display: grid;
+  grid-template-columns: 1fr 1.65fr;
+  gap: 32px;
+  padding: 80px 0 72px;
+  border-bottom: 1px solid var(--borda);
+}
+
+.sobre p {
+  max-width: 630px;
+  margin: 0;
+  color: var(--texto-secundario);
+  font-size: 1.125rem;
+}
+
+.sobre p + p {
+  margin-top: 12px;
+}
+
+.secao-projetos {
+  padding: 66px 0 76px;
+}
+
+.lista-projetos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: start;
+  gap: 20px;
+  margin-top: 26px;
+}
+
+.cartao {
+  padding: 26px;
+  border: 1px solid var(--borda);
+  border-top: 3px solid #84a48b;
+  border-radius: 8px;
+  background-color: white;
+}
+
+.cartao h3 {
+  margin-top: 10px;
+}
+
+.resumo, .detalhes p {
+  margin: 10px 0 16px;
+  color: var(--texto-secundario);
+}
+
+.tecnologias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tecnologias li {
+  padding: 5px 10px;
+  border-radius: 20px;
+  background-color: #e9f1e8;
+  color: var(--verde-escuro);
+  font-size: 0.875rem;
+}
+
+.botao-detalhes {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  margin-top: 22px;
+  padding: 14px 0 0;
+  border: 0;
+  border-top: 1px solid var(--borda);
+  background: transparent;
+  color: var(--verde);
+  font-weight: bold;
+  text-align: left;
+}
+
+.botao-detalhes:hover {
+  text-decoration: underline;
+}
+
+.botao-detalhes span {
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.detalhes a {
+  color: var(--verde);
+  font-weight: bold;
+}
+
+.rodape {
+  background-color: var(--verde-escuro);
+  color: #edf4ed;
+}
+
+.rodape p {
+  margin: 0;
+}
+
+.rodape a {
+  font-size: 0.9375rem;
+}
+
+@media (max-width: 800px) {
+  .apresentacao {
+    min-height: auto;
+    gap: 24px;
+  }
+
+  .lista-habilidades {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: calc(100% - 32px);
+  }
+
+  .cabecalho .barra {
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    padding: 12px 0;
+  }
+
+  .apresentacao, .sobre, .lista-projetos {
+    grid-template-columns: 1fr;
+  }
+
+  .apresentacao {
+    gap: 32px;
+    padding: 46px 0 50px;
+  }
+
+  .retrato {
+    width: calc(100% - 15px);
+    max-width: 340px;
+    justify-self: start;
+  }
+
+  .secao-habilidades, .cartao {
+    padding: 22px;
+  }
+
+  .lista-habilidades {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sobre, .secao-projetos {
+    gap: 18px;
+    padding: 48px 0;
+  }
+
+  .rodape .barra {
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    padding: 16px 0;
+  }
+}

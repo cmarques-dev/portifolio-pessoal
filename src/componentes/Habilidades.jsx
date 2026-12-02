@@ -8,8 +8,21 @@ export default function Habilidades({ habilidades }) {
         {habilidades.map(function (habilidade) {
           return (
             <li key={habilidade.nome}>
-              <strong>{habilidade.nome}</strong>
-              <span>{habilidade.descricao}</span>
+              {habilidade.icone ? (
+                <img
+                  className="icone-habilidade"
+                  src={import.meta.env.BASE_URL + "icones/" + habilidade.icone}
+                  alt=""
+                  width="28"
+                  height="28"
+                />
+              ) : habilidade.nome === "SQL" && (
+                <span className="icone-banco" aria-hidden="true" />
+              )}
+              <div>
+                <strong>{habilidade.nome}</strong>
+                <span className="descricao-habilidade">{habilidade.descricao}</span>
+              </div>
             </li>
           );
         })}

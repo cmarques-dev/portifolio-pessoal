@@ -1,29 +1,61 @@
 ﻿export const perfil = {
-  nome: "Alex",
-  area: "Desenvolvimento web",
-  descricao: "Estudo desenvolvimento front-end e gosto de transformar o que aprendo em páginas úteis, acessíveis e fáceis de usar.",
-  sobre: "Tenho interesse em design de interfaces e gosto de entender como decisões de layout, contraste e navegação afetam a experiência de quem usa uma página.",
-  objetivo: "Quero aprofundar meus conhecimentos em React e ganhar prática trabalhando em projetos web em equipe.",
+  nome: "Carlos Marques",
+  area: "Desenvolvimento e análise de dados",
+  descricao: "Estou no 3º semestre de Análise e Desenvolvimento de Sistemas na Unilago.",
+  sobre: "Profissional e estudante da area de tecnologia.",
+  objetivo: "Atualmente estudo Python para desenvolvimento de aplicacoes e analise de dados. Possuo interesse em desenvolvimento Fullstack.",
   foto: "/perfil.jpg",
-  descricaoFoto: "Retrato ilustrativo de perfil",
+  descricaoFoto: "Foto de Carlos Marques",
 };
 
 export const habilidades = [
-  { nome: "HTML", descricao: "Estrutura semântica" },
-  { nome: "CSS", descricao: "Layouts responsivos" },
-  { nome: "JavaScript", descricao: "Lógica e interação" },
-  { nome: "React", descricao: "Componentes e estado" },
-  { nome: "Vite", descricao: "Ambiente de desenvolvimento" },
-  { nome: "Git", descricao: "Controle de versão" },
+  { nome: "Python", icone: "python.svg", descricao: "Lógica e programação" },
+  { nome: "SQL", descricao: "Consultas e manipulação de dados" },
+  { nome: "JavaScript", icone: "javascript.svg", descricao: "Lógica e eventos básicos" },
+  { nome: "React", icone: "react.svg", descricao: "Componentes e estado básico" },
+  { nome: "GitHub", icone: "github.svg", descricao: "Colaboração e versionamento" },
+  { nome: "Git", icone: "git.svg", descricao: "Controle de versão" },
+  { nome: "Excel avançado", icone: "planilha.svg", descricao: "Planilhas e análise de dados" },
+  { nome: "Power BI básico", icone: "grafico.svg", descricao: "Painéis e visualização de dados" },
+  { nome: "Pacote Office", icone: "documentos.svg", descricao: "Ferramentas de produtividade" },
+];
+
+export const experienciasProfissionais = [
+  {
+    empresa: "DUAL M. W. TECNOLOGIA LTDA",
+    cargos: [
+      {
+        nome: "Analista de Suporte I",
+        periodo: "Agosto de 2026 a dezembro de 2026",
+        vinculo: "Estágio",
+        ferramentas: ["SQL"],
+      },
+    ],
+  },
+  {
+    empresa: "Megadan Nestlé Broker",
+    cargos: [
+      {
+        nome: "Assistente de Vendas Sênior",
+        periodo: "Março de 2024 a julho de 2026",
+        ferramentas: ["SQL", "Excel avançado", "Power BI básico", "Pacote Office"],
+      },
+      {
+        nome: "Auxiliar Administrativo Comercial",
+        periodo: "Abril de 2023 a março de 2024",
+        vinculo: "Jovem Aprendiz",
+      },
+    ],
+  },
 ];
 
 export const projetos = [
   {
     id: "cadastro",
-    tipo: "Referência da aula",
+    tipo: "Trabalho acadêmico",
     titulo: "Cadastro de produtos",
-    resumo: "Uma loja de estudo com formulário para cadastrar, editar e remover produtos.",
-    detalhes: "O código da aula organiza os produtos em uma lista e atualiza a interface conforme os dados mudam. As funções nomeadas e o CSS direto serviram de referência para este portfólio.",
+    resumo: "Formulário para cadastrar, editar e remover produtos.",
+    detalhes: "A lista é atualizada após cada alteração, e o contador acompanha as inclusões e exclusões.",
     tecnologias: ["HTML", "CSS", "JavaScript"],
     link: "https://github.com/cmarques-dev/form-cadastro-produtos",
     textoLink: "Ver repositório da aula",
@@ -32,10 +64,18 @@ export const projetos = [
     id: "portfolio",
     tipo: "Projeto acadêmico",
     titulo: "Portfólio pessoal",
-    resumo: "Uma página responsiva que reúne minha apresentação, minhas habilidades e meus estudos.",
-    detalhes: "Cada cartão recebe os dados do projeto por props. O componente de projetos usa useState para controlar qual resumo expandido aparece na página.",
+    resumo: "Página sobre minha formação, experiência e projetos.",
+    detalhes: "Usei React para montar as seções e controlar a abertura dos detalhes dos projetos.",
     tecnologias: ["React", "Vite", "CSS"],
-    link: "#inicio",
-    textoLink: "Voltar à apresentação",
+  },
+  {
+    id: "controle-financeiro",
+    tipo: "Projeto pessoal",
+    titulo: "Controle financeiro",
+    resumo: "Aplicação de terminal para registrar receitas e despesas.",
+    detalhes: "Permite editar ou excluir transações e consultar relatórios financeiros.",
+    tecnologias: ["Python", "MySQL"],
+    link: "https://github.com/cmarques-dev/controle-financeiro",
+    textoLink: "Ver código no GitHub",
   },
 ];

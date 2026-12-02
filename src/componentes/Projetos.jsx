@@ -20,7 +20,7 @@ export default function Projetos({ projetos }) {
               key={projeto.id}
               projeto={projeto}
               aberto={projetoAberto === projeto.id}
-              aoAlternar={function () { alternarProjeto(projeto.id); }}
+              aoAlternar={alternarProjeto}
             />
           );
         })}

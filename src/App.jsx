@@ -11,7 +11,7 @@ import { perfil, habilidades, experienciasProfissionais, projetos } from "./dado
 export default function App() {
   return (
     <>
-      <Cabecalho nome={perfil.nome} />
+      <Cabecalho/>
       <main id="conteudo" className="container">
         <Apresentacao perfil={perfil} />
         <SobreMim sobre={perfil.sobre} objetivo={perfil.objetivo} />
@@ -19,7 +19,7 @@ export default function App() {
         <ExperienciaProfissional experiencias={experienciasProfissionais} />
         <Projetos projetos={projetos} />
       </main>
-      <Rodape nome={perfil.nome} />
+      <Rodape/>
     </>
   );
 }
